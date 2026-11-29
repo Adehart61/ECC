@@ -1,0 +1,2 @@
+# The repo root ignores marketing/; this product keeps its marketing drafts in git.
+!marketing/
